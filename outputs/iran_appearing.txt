@@ -1,24 +1,37 @@
 # Iranian-exit (≥2/3 GeoIP APIs confirmed) — websites will see you as in Iran
 # Recommended: majority vote across 3 independent GeoIP services.
 Use this if you need your exit IP to appear Iranian to external sites.
-# Generated: 2026-12-05 12:24 UTC | 17 configs
+# Generated: 2026-12-05 21:26 UTC | 30 configs
 #
 # NOT included: armenian_bridge configs — those show Armenian IPs to sites.
 
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw@net.soft98ver2.com:301#YFZ
+vless://4ff54f85-0eed-43c5-9cfa-14e73ae94de8@176.117.107.14:443?mode=packet-up&path=%2Fc4e831f911&security=reality&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22,%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22,%22hMaxReusableSecs%22%3A%223600-7200%22,%22hKeepAlivePeriod%22%3A60%7D%7D&pbk=PqNEelc7v0y91mSu9eroHgHA7K9TRMn5N4oYo1JPsHs&fp=chrome&type=xhttp&sni=www.amazon.com&sid=a5faf90b8b98a0f4#REALITY|IR🇮🇷
+vless://96926602-5aa5-45d1-8731-cf7ef576c641@81.12.33.93:32455?security=reality&encryption=none&pbk=nq89w7HuqL3kv5KKnFSq1C6cM8_v1Xn9jS-0dLtgcD4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=2a49d879340db0da#REALITY|IR🇮🇷
 vless://808fd42f-9a5e-4821-8d07-788896cdbdf8@5.202.75.85:443?alpn=h2,http/1.1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=nl.darkvpn.info&type=tcp#ᴛᴇʟᴇɢʀᴀᴍ
-vless://02156f38-8366-429c-8b60-0d8038cafe63@45.81.18.34:443?security=reality&encryption=none&pbk=ioufLXV7_DfXZ1oomDTaUMxdduFNWI-j4Ssa3QuME0Q&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.aparat.com&sid=bcf760#@Vip_Security
 vless://2f1dd0d3-9425-4d1f-81eb-48102a97b183@ir2.mobileemdad.top:443?security=reality&encryption=none&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=aefc7f3722#@vmesskhodam
 vless://35cc6f82-09f0-4890-841b-7e44355705a4@de.trackless.sbs:19444?security=reality&encryption=none&pbk=gU7zZLaPvCNsgvu4DFSo7K6wD47Al2IWDqtHCjkKyXs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=44ae4d30a085848f#@mehrosaboran
 vless://6b16c937-62d2-4ed2-870a-6ba52f86f744@de2.storevpn.shop:22454?security=reality&encryption=none&pbk=rv0ikVw4F0sDiSOkXuM7yxBx0aRZbZXwR1zTC7js-Hs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=afe2fadccfee4514#@ICV2RAY
-vless://3a28b401-2b8b-4567-b1ff-ab25f146902d@ir7.mobileemdad.top:443?security=reality&encryption=none&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=f88610dd#@TEHRANARGO
 vless://827006c2-eb4a-410b-a936-90ea0da0dd06@gift.configfast.pro:8686?security=reality&encryption=none&pbk=BR3Q_CEEv-EcB9nC68AWjM6-83rP9yISzaoq-_agmV4&headerType=http&fp=chrome&spx=/638b60a85282616&type=tcp&sni=s.mzstatic.com&sid=41ff#@VPsave
 vless://8962bb96-a789-4ebe-831e-5d83b182a325@de.storevpn.shop:22452?security=reality&encryption=none&pbk=rv0ikVw4F0sDiSOkXuM7yxBx0aRZbZXwR1zTC7js-Hs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=afe2fadccfee4514#@V2ray_confiig
+vless://4e2246aa-e475-4522-bb64-b30078ae24d2@cl.northbookway.shop:9090?encryption=none&security=reality&sni=play.google.com&fp=chrome&pbk=PjrfeECmiwCprZuCEwKnBMHR-DrMsJD3grImGepVpE0&sid=875f583f92dbd40e&type=grpc&authority=&serviceName=grpc-main-2026&mode=gun#[🇮🇷]t.me/v2ray_configs_pools
 vless://a7f4c93a-98e1-4835-82f0-0571f8378d14@185.143.233.5:443?path=%2Fchat%3Fed%3D128&security=tls&alpn=h2,http%2F1.1&encryption=none&insecure=1&host=hn.8lack.ir&fp=firefox&type=ws&allowInsecure=1&sni=hn.8lack.ir#@Vip_Security
 vless://bcbb541b-6e85-4115-a26a-8cf67eca09cf@185.143.233.233:443?path=%2Fvoip&security=tls&encryption=none&insecure=1&host=pishparda.ir&fp=chrome&type=ws&allowInsecure=1&sni=pishparda.ir#@Vip_Security
+vless://445a4c86-9cab-46d3-9d9e-ec7107be688b@185.208.174.236:80?security=none&encryption=none&headerType=none&type=tcp#@Vip_Security
 vless://30fcec7f-164b-465c-87f4-b93784a6056b@185.226.140.140:8880?path=/&security=none&encryption=none&host=azsv1.drpingservice.com&type=ws#@hopev2ray🤍
 vless://2402a18b-77f3-4346-db46-4284cb037bb3@snapp.ir:2087?path=/BetForward&security=tls&encryption=none&host=cdn.xelira.ir&fp=chrome&type=ws&sni=cdn.xelira.ir#@VpnCostumer+|+بیا+تو+وصل+باش+💙
 vless://2e409cdc-d0c9-4fc0-b285-9371034b8002@1.call-me-seyed.ir:8080?path=/&security=none&encryption=none&type=ws#TEL;Father_vpn
 vless://22c6684b-cd4f-4c8e-62e3-a17fc698471f@s2.zynetraq.ir:2087?alpn=h2,http/1.1,h3&encryption=none&extra={
+vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=/BetForward&security=tls&encryption=none&extra={
+vless://3b91c6b2-d867-43ff-be4b-5d0fea797110@gery.dimoby.ir:80?&type=ws&headerType=none&host=gery.dimoby.ir&path=/WEbSOCKLET#🇩🇪
 vless://21d557b8-36cd-4e5b-983f-e94e933001a3@tun.pannexo.ir:2053?mode=auto&path=/&security=tls&encryption=none&insecure=0&host=tun2.pannexo.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=tun2.pannexo.ir#@confing_v2rayy
+vless://1e9b1211-9746-414d-894e-96be5e8d4537@edge.n3webhosting.com:443?path=/api&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=edge.n3webhosting.com#@VPsave
 vless://83e56eb0-0876-4647-8ff2-e408cf4247e3@DETUN.PRIMESELL.IR:3535?&security=tls&fp=chrome&sni=pars.aitseller.ir&type=ws&headerType=none&host=ttuit.aitseller.ir&path=/#🇩🇪
-vless://3b91c6b2-d867-43ff-be4b-5d0fea797110@gery.dimoby.ir:80?encryption=none&host=&path=/WEbSOCKLET&security=none&type=ws#🇮🇷237562
+vless://87168779-b8ee-4e28-bea4-7f9604c74e3c@irnther.netbazshop.ir:2083?encryption=none&security=tls&sni=sslcfgs.netbazshop.ir&fp=chrome&type=xhttp&host=nether.netbazshop.ir&path=/&mode=stream-up&extra={
+vless://8c561eb2-f643-49ce-b5b6-81690ec268c0@b2n.ir:2087?mode=auto&path=/FiShChIpS&security=tls&encryption=none&extra={
+vless://58ea8326-65e1-4848-9ee6-cb6bc8753ba5@www.zula.ir:443?mode=multi&security=tls&encryption=none&type=grpc&serviceName=@VPNCUSTOMIZE,@VPNCUSTOMIZE&sni=V2ray-Napsternet-Irancell-Iran-Fair.Varzesh3-CDN.site#MTN+ZULA+@vpnsal
+trojan://Q2N72BKBByXWys3xXi2BKv-VwSEpPypQ@ir8.jetpingnet.com:2104?mode=stream-up&path=/&security=tls&alpn=h2&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=dl.jetpingnet.com#♾️𝗝𝗼𝗶𝗻➠🆔️
+vmess://eyJhZGQiOiIxODUuMTQzLjIzNC4xMjAiLCJhaWQiOiIwIiwiaG9zdCI6Imtvb2NoZWhwYXMuY29tIiwiaWQiOiJiODMxMzgxZC02MzI0LTRkNTMtYWQ0Zi04Y2RhNDhiMzA4MTEiLCJuZXQiOiJ3cyIsInBhdGgiOiIvZ3JhcGhxbCIsInBvcnQiOiI4MCIsInBzIjoi2qnYp9mG2YHbjNmG2q8g2YfYp9uMINio24zYtNiq2LEgOiBWMnJheU5HaUAiLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiIiwidiI6IjIifQ==
+vmess://eyJhZGQiOiJhZWxpLm9yZXZpeC5pciIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI4YjEzODhjYS03Yzg3LTQyY2EtYTBkMS03N2U1MTEyMzU3ZDYiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjQyMDAiLCJwcyI6IklSXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IHwgYWVsaS5vcmV2aXguaXItNDIwMCB8IDY1OC4yNW1zIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMSXo0cUlVdm5kMDFmVmlmYU14TnlhX2o@get.farabot.lol:28060
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpSWF9tbFN2QWhGVGN6c1BtV3lKX2lTVEZnR00yMGc3dQ==@ir1.daropanjareh1986.ir:2103#🇮🇷237943
