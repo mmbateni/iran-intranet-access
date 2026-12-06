@@ -1,2 +1,4 @@
-# Armenia→Iran bridge-verified — 2026-12-06 12:22 UTC
-# 0 configs
+# Armenia→Iran bridge-verified — 2026-12-06 21:27 UTC
+# 2 configs
+vless://eaa34d9f-662d-4378-8210-3508b5eee727@217.216.218.123:443?mode=auto&security=reality&encryption=none&pbk=B4gdMxfjdXtFuqg-Ek9CDKiJT6QQiKb-tV2VODt_ik0&type=xhttp&sni=savesafe.top&sid=def9b800fb6a3ddb#REALITY|DE🇩🇪
+vless://713142c9-ad09-4894-b35c-645423f3f6c9@mirror.embrofree.org:443?security=reality&encryption=none&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28&headerType=none&fp=chrome&type=tcp&sni=dl-cdn.alpinelinux.org#@v2ray313
