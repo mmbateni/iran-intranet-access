@@ -1,3 +1,5 @@
-# IR mobile (MCI/Irancell/Rightel) — 2026-12-06 21:27 UTC
-# 1 configs
+# IR mobile (MCI/Irancell/Rightel) — 2026-12-07 13:59 UTC
+# 3 configs
 vless://1d46250c-f015-439d-a7fd-c4d9e2a4c63d@91.92.137.165:443?mode=gun&security=tls&alpn=h2&encryption=none&authority=bg.oncloudvpn.com&insecure=0&fp=chrome&type=grpc&serviceName=grpc&allowInsecure=0&sni=bg.oncloudvpn.com#@Shh_Proxy-New³
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw@net.soft98ver2.com:301#YFZ
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw@ger2.soft98ver2.com:305#YFZ
