@@ -1,4 +1,4 @@
-# IR mobile (MCI/Irancell/Rightel) — 2026-12-11 06:45 UTC
+# IR mobile (MCI/Irancell/Rightel) — 2026-12-11 19:58 UTC
 # 3 configs
 vless://466f1e48-4591-4827-85f6-2e3f3719ebaa@91.92.49.71:12391?security=reality&encryption=none&pbk=X7yrQMlwGPtAz3-tp5ZYNl4TsK7-eZhEZT_UXnIYYEc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=polandauth.travel-train.cc&sid=0ae49955ad8a90c4#@VPsave
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@net.soft98ver2.com:301#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+net.soft98ver2.com-301+%7C+257.59ms
