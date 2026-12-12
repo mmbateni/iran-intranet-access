@@ -1,2 +1,3 @@
-# Armenian corridor bridge (all) — 2026-12-11 19:58 UTC
-# 0 configs
+# Armenian corridor bridge (all) — 2026-12-12 06:42 UTC
+# 1 configs
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxcnRUbUVkck5NWGwyRndydWc1SnV6N0xzQkRTcTNkRg==@193.106.222.179:1080#🇦🇲AM-🚀@VPNine1
