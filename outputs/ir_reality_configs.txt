@@ -1,10 +1,13 @@
-# IR-exit + VLESS Reality (best DPI resistance) — 2026-12-14 19:52 UTC
-# 8 configs
-vless://5616efe6-28e9-445c-be5b-51c7e78d7d17@94.183.179.223:443?encryption=none&fp=&pbk=DfnFVdC-dz1d543rDLosl8dWJo8PDa-ppIzWcp2jdQI&security=reality&serviceName=grpc-tunnel&sni=tsum.tsumshop.org&type=grpc#REALITY|GB🇬🇧
-vless://a8dffcbf-d83e-4711-8694-3a865c39704f@109.122.201.190:8448?mode=stream-one&path=/static/app/v3&security=reality&encryption=none&extra={
+# IR-exit + VLESS Reality (best DPI resistance) — 2026-12-15 10:58 UTC
+# 11 configs
 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=chrome&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&sid=7f1e29593aa94ad1&type=tcp&headerType=none#🇬🇧
+vless://a8dffcbf-d83e-4711-8694-3a865c39704f@109.122.201.190:8448?mode=stream-one&path=/static/app/v3&security=reality&encryption=none&extra={
 vless://06fcc3c9-1853-4eaa-8ba4-de6b9a798939@109.122.195.183:25565?mode=auto&path=/&security=reality&encryption=none&pbk=SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo&fp=chrome&spx=/9nB95iNxoS5lLU0&type=xhttp&sni=www.pinterest.com&sid=fdf99d671c6af0#🇨🇵@v2ray_configs_pools
 vless://46b906bb-991f-4bc9-9a01-8456073ae1e4@78.109.198.196:24862?security=reality&encryption=none&pbk=PEk5pQ53EE5LWJlR_DsUrvaskv7fHbcx3K0ff22Rql4&headerType=&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=digikala.com&sid=e4d4d5f837#🇮🇷IR-🚀@VPNine1
 vless://86e548ab-a33a-4cf6-98dd-2fa1158afaaa@5.180.21.86:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kazakhstan.letsconnectpoint.com&pbk=v36yrZJ-5Zikx9eh_SXaoDS2GuobOA4_WLagBVO0vxk&sid=a9c3f7e2&fp=chrome#@VPsave
-vless://048d28c3-be64-46a7-9375-aefcff5ecc9c@mych.lostgaming.ir:2626?mode=auto&path=/Deliveryxut&security=reality&encryption=mlkem768x25519plus.native.0rtt.lXgnMVFwg4gX2HKZIPtjlSNS_QzQjs_uklSPbTzImgo&pbk=3ie1FxvUVye5Vxv5dPjiGSbkVELMvUVJ_NrPdSB2SAU&host=channel.varna-rp.ir&fp=chrome&type=xhttp&sni=Aparat.com&sid=d730b1113d638b44#@𝗠𝗲𝘁𝗶𝗩𝗜𝗣⚡🇩🇪⚡
 vless://6a5c8033-2d73-4ecb-b848-f61760bc283f@beta.altheora.ir:42188?security=reality&encryption=mlkem768x25519plus.native.0rtt.tYoZ5dtMVbfYxR8Tr7vgqmQb5Q340ZcDY5MWL6389Rk&pbk=wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=c28e2cf08428af00#@VPsave
+vless://054f4679-2dfe-4718-af5c-bcaf267f9eee@trt5.mobileemdad.top:443?encryption=none&security=tls&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=trt5.mobileemdad.top&fp=chrome#@filembad
+vless://10a17971-ab9a-499a-a40d-f2c6eaaf8639@ir.lnternet.top:443?security=reality&encryption=none&pbk=lerODwIFM0FeqzdJFm4vkdk53URnpufR0FkvXC5lk2Q&headerType=none&fp=chrome&type=tcp&sni=itunes.apple.com&sid=3fc755bdf870ee1f#@meliproxyy
+vless://3c15925b-9ff2-47f5-ab35-657510572881@login.arakphone.ir:13323?security=reality&encryption=mlkem768x25519plus.native.0rtt.HA2Limh_x-YBQpCkBZyhz2-FjRnrTTokRpcP46QuxBc&pbk=xYXiowxhfgwNogSMqKj_TsGB8xJ7mMcXqJPkWnxhj2o&headerType=none&fp=chrome&type=tcp&sni=farsroid.ir&sid=a66144f6e5932875#🇮🇷243810
+vless://16202ed0-c1e1-4663-84d2-901963e3f96d@login.arakphone.ir:9742?security=reality&encryption=mlkem768x25519plus.native.0rtt.Y6LqIeUS_8JI6OVC-CMKFPC2bo_bUoiv97mXGQbLGiA&pbk=9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aparat.com&sid=714b998e91fb2476#REALITY|IR🇮🇷
+vless://b4c5a66f-1f66-4262-b72d-c6aa661abc2c@sv-fr2.cdnturbo.net:443?security=reality&encryption=none&pbk=0jolgptjjXxVsUgMPN_mcoyHET2uHQ7onbAMZ7uCc2w&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=8d0a77a398415b0e#@Vip_Security
