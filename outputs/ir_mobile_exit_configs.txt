@@ -1,4 +1,4 @@
-# IR mobile (MCI/Irancell/Rightel) — 2026-12-16 21:55 UTC
+# IR mobile (MCI/Irancell/Rightel) — 2026-12-17 10:17 UTC
 # 3 configs
 vless://06d371b4-84d5-46a6-8e9c-b12c88bd78ca@89.34.219.222:8443?security=tls&alpn=http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=ge.flen-service.biz#@NexGozar
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@net.soft98ver2.com:301#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+net.soft98ver2.com-301+%7C+214.98ms

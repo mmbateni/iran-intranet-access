@@ -1,5 +1,2 @@
-# Armenian corridor bridge (all) — 2026-12-16 21:55 UTC
-# 3 configs
-vless://eaa34d9f-662d-4378-8210-3508b5eee727@217.216.218.123:443?mode=auto&security=reality&encryption=none&pbk=B4gdMxfjdXtFuqg-Ek9CDKiJT6QQiKb-tV2VODt_ik0&type=xhttp&sni=savesafe.top&sid=def9b800fb6a3ddb#REALITY|DE🇩🇪
-vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#@ICV2RAY
-vless://7fea49de-12e9-4a44-adf9-a3ada7ad0cfb@lnd.onlysima.com:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4&security=reality&sni=lnd.onlysima.com&type=tcp#📤68@oneclickvpnkeys
+# Armenian corridor bridge (all) — 2026-12-17 10:17 UTC
+# 0 configs
