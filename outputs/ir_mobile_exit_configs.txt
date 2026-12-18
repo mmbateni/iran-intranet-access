@@ -1,5 +1,4 @@
-# IR mobile (MCI/Irancell/Rightel) — 2026-12-18 09:57 UTC
-# 3 configs
-vless://06d371b4-84d5-46a6-8e9c-b12c88bd78ca@89.34.219.222:8443?alpn=http%2F1.1&encryption=none&fp=chrome&security=tls&sni=ge.flen-service.biz&type=tcp#DE🇩🇪
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@net.soft98ver2.com:301#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+net.soft98ver2.com-301+%7C+262.27ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@ger2.soft98ver2.com:305#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+ger2.soft98ver2.com-305+%7C+335.32ms
+# IR mobile (MCI/Irancell/Rightel) — 2026-12-18 18:18 UTC
+# 2 configs
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@net.soft98ver2.com:301#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+net.soft98ver2.com-301+%7C+309.11ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@ger2.soft98ver2.com:305#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+ger2.soft98ver2.com-305+%7C+330.34ms
