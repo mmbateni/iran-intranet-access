@@ -1,5 +1,4 @@
-# IR mobile (MCI/Irancell/Rightel) — 2026-12-21 21:49 UTC
-# 3 configs
-vless://0d214272-943f-43f7-bc3a-175aada1ab1e@svnport.Etsal1.sbs:9090?security=reality&encryption=none&pbk=KcG0J5yvtAz1PesJQhEEOYvwXTByLW3eYDUdNbEgC2k&headerType=none&fp=chrome&type=tcp&sni=www.jetbrains.com&sid=6479e7998e395eb9#@VPsave
+# IR mobile (MCI/Irancell/Rightel) — 2026-12-22 10:39 UTC
+# 2 configs
 vless://06d371b4-84d5-46a6-8e9c-b12c88bd78ca@89.34.219.222:8443?alpn=http%2F1.1&encryption=none&fp=chrome&security=tls&sni=ge.flen-service.biz&type=tcp#DE🇩🇪
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?type=grpc&security=tls&fp=firefox&sni=feeds-k8uw.sagereef.org&serviceName=mobile.api.Event&encryption=none#MD🇲🇩
