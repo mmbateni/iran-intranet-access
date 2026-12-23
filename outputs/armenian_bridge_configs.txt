@@ -1,3 +1,4 @@
-# Armenian corridor bridge (all) — 2026-12-23 10:40 UTC
-# 1 configs
+# Armenian corridor bridge (all) — 2026-12-23 19:42 UTC
+# 2 configs
 vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#@MDvpnSEC
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?sni=es1.efv.me&fp=chrome&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%E4%BF%84%E7%BD%97%E6%96%AF%20%7C%20RUS%20%231

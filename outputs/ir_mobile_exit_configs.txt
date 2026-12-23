@@ -1,3 +1,5 @@
-# IR mobile (MCI/Irancell/Rightel) — 2026-12-23 10:40 UTC
-# 1 configs
-vless://232949d1-5800-4d4e-b281-031f6bea1a42@dl.tak3.uploadeliasiran01.ir:8443?security=reality&encryption=none&pbk=9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ&headerType=none&fp=chrome&type=tcp&sni=www.aparat.com&sid=39b301abbc615e74#🇮🇷249439
+# IR mobile (MCI/Irancell/Rightel) — 2026-12-23 19:42 UTC
+# 3 configs
+vless://0d214272-943f-43f7-bc3a-175aada1ab1e@svnport.Etsal1.sbs:9090?security=reality&encryption=none&pbk=KcG0J5yvtAz1PesJQhEEOYvwXTByLW3eYDUdNbEgC2k&headerType=none&fp=chrome&type=tcp&sni=www.jetbrains.com&sid=6479e7998e395eb9#@VPsave
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@net.soft98ver2.com:301#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+net.soft98ver2.com-301+%7C+198.82ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@ger2.soft98ver2.com:305#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+ger2.soft98ver2.com-305+%7C+198.69ms
