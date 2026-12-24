@@ -1,3 +1,5 @@
-# Armenia→Iran bridge-verified — 2026-12-24 10:48 UTC
-# 1 configs
-vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?mode=stream-one&path=/api/v2/upload/3fbb8f8682ada65ff65a0ae3&security=tls&encryption=none&insecure=1&host=es1.efv.me&fp=chrome&type=xhttp&allowInsecure=1&sni=es1.efv.me#🇪🇸249917
+# Armenia→Iran bridge-verified — 2026-12-24 19:39 UTC
+# 3 configs
+vless://c009221d-2569-4db8-9a19-1e62fd6f918c@157.228.66.66:443?security=reality&encryption=none&pbk=cZ-oj84L5vfpD_kkybVOPtwMKSXn6lvY1QNyfvJBxEo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=157.228.66.66&sid=ad640859b60c3cdf#@NexGozar
+vless://8800cf1c-6a70-42e2-98e3-bf8308bacfbe@178.160.229.121:443?mode=packet-up&path=/api/v1/tiles&security=reality&encryption=none&pbk=1DFPjPAr5meUaXBdTX2WMZu9BWV39TXV5N36Ske6_A0&fp=chrome&type=xhttp&sni=base.reservps.live&sid=a7df9e0cde3e1d79#@ConfigV2RayNG
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?&security=tls&fp=chrome&sni=es1.efv.me&type=xhttp#%F0%9F%87%AA%F0%9F%87%B8%20%E8%A5%BF%E7%8F%AD%E7%89%99%20%7C%20ESP
