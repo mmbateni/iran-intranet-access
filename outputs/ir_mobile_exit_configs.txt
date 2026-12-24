@@ -1,5 +1,4 @@
-# IR mobile (MCI/Irancell/Rightel) — 2026-12-23 19:42 UTC
-# 3 configs
-vless://0d214272-943f-43f7-bc3a-175aada1ab1e@svnport.Etsal1.sbs:9090?security=reality&encryption=none&pbk=KcG0J5yvtAz1PesJQhEEOYvwXTByLW3eYDUdNbEgC2k&headerType=none&fp=chrome&type=tcp&sni=www.jetbrains.com&sid=6479e7998e395eb9#@VPsave
+# IR mobile (MCI/Irancell/Rightel) — 2026-12-24 10:48 UTC
+# 2 configs
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@net.soft98ver2.com:301#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+net.soft98ver2.com-301+%7C+198.82ms
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@ger2.soft98ver2.com:305#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+ger2.soft98ver2.com-305+%7C+198.69ms
