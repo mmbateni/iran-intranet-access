@@ -1,4 +1,2 @@
-# IR mobile (MCI/Irancell/Rightel) — 2026-12-25 10:57 UTC
-# 2 configs
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@ger2.soft98ver2.com:305#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+ger2.soft98ver2.com-305+%7C+259.1ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@net.soft98ver2.com:301#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+net.soft98ver2.com-301+%7C+224.2ms
+# IR mobile (MCI/Irancell/Rightel) — 2026-12-25 19:26 UTC
+# 0 configs
