@@ -1,4 +1,2 @@
-# Armenia→Iran bridge-verified — 2026-12-25 19:26 UTC
-# 2 configs
-vless://c009221d-2569-4db8-9a19-1e62fd6f918c@157.228.66.66:443?security=reality&encryption=none&pbk=cZ-oj84L5vfpD_kkybVOPtwMKSXn6lvY1QNyfvJBxEo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=157.228.66.66&sid=ad640859b60c3cdf#@NexGozar
-vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#@MDvpnSEC
+# Armenia→Iran bridge-verified — 2026-12-26 10:29 UTC
+# 0 configs
