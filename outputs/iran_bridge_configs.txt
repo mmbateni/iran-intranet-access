@@ -1,4 +1,4 @@
-# Armenia→Iran bridge-verified — 2026-12-26 18:18 UTC
+# Armenia→Iran bridge-verified — 2026-12-27 10:38 UTC
 # 2 configs
-vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#@GozargahAzad|🇹🇷
-vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?sni=es1.efv.me&fp=chrome&security=tls#%F0%9F%87%AA%F0%9F%87%B8%20%E8%A5%BF%E7%8F%AD%E7%89%99%20%7C%20ESP%20%231
+vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#@MDvpnSEC
+vless://8800cf1c-6a70-42e2-98e3-bf8308bacfbe@178.160.229.121:443?mode=packet-up&path=/api/v1/tiles&security=reality&encryption=none&pbk=1DFPjPAr5meUaXBdTX2WMZu9BWV39TXV5N36Ske6_A0&fp=chrome&type=xhttp&sni=base.reservps.live&sid=a7df9e0cde3e1d79#🇦🇲
