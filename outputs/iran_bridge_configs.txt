@@ -1,3 +1,3 @@
-# Armenia→Iran bridge-verified — 2026-12-27 18:34 UTC
+# Armenia→Iran bridge-verified — 2026-12-28 12:06 UTC
 # 1 configs
-vless://8800cf1c-6a70-42e2-98e3-bf8308bacfbe@178.160.229.121:443?mode=packet-up&path=/api/v1/tiles&security=reality&encryption=none&pbk=1DFPjPAr5meUaXBdTX2WMZu9BWV39TXV5N36Ske6_A0&fp=chrome&type=xhttp&sni=base.reservps.live&sid=a7df9e0cde3e1d79#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20450095
+vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#@MDvpnSEC
