@@ -1,2 +1,3 @@
-# Armenian corridor bridge (all) — 2026-12-29 21:13 UTC
-# 0 configs
+# Armenian corridor bridge (all) — 2026-12-30 11:21 UTC
+# 1 configs
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?allowInsecure=0&sni=es1.efv.me&fp=chrome&security=tls#%F0%9F%87%AA%F0%9F%87%B8ES_1%7C1.5MB/s

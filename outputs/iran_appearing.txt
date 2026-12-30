@@ -1,13 +1,14 @@
 # Iranian-exit (≥2/3 GeoIP APIs confirmed) — websites will see you as in Iran
 # Recommended: majority vote across 3 independent GeoIP services.
 Use this if you need your exit IP to appear Iranian to external sites.
-# Generated: 2026-12-29 21:13 UTC | 6 configs
+# Generated: 2026-12-30 11:21 UTC | 7 configs
 #
 # NOT included: armenian_bridge configs — those show Armenian IPs to sites.
 
 vless://27adf238-8358-482a-b72f-b3139d497cf3@cpu.mehranpccomp.com:2086?mode=stream-one&path=/explore&security=reality&encryption=none&extra={
+vless://f0f14b89-87df-e739-9b95-74f6f8d93e74@onix.pingfoor12ms.qzz.io:9007?security=reality&encryption=none&pbk=ZJe6qPBa2m9URVCR4Ji-U25k5kT2UHWdFza0LV3d-jI&headerType=none&fp=chrome&spx=/eli9vk7a7cud&type=tcp&sni=mirror.rasanegar.com&sid=4b97c605#@FarazV2ray
 vless://a7f4c93a-98e1-4835-82f0-0571f8378d14@185.143.233.5:443?path=%2Fchat%3Fed%3D128&security=tls&alpn=h2,http%2F1.1&encryption=none&insecure=1&host=hn.8lack.ir&fp=firefox&type=ws&allowInsecure=1&sni=hn.8lack.ir#@Vip_Security
 vless://bcbb541b-6e85-4115-a26a-8cf67eca09cf@185.143.233.233:443?path=%2Fvoip&security=tls&encryption=none&insecure=1&host=pishparda.ir&fp=chrome&type=ws&allowInsecure=1&sni=pishparda.ir#@Vip_Security
-vless://5a5c1c0e-8a78-41d5-932e-dafe58f25932@5.160.252.215:1500?mode=auto&path=/7890&security=none&encryption=none&extra={
+vless://a46f323c-2cb1-4bc4-822f-04c054b77de5@5.160.252.215:1500?mode=auto&path=/7890&security=none&encryption=none&extra={
 vless://2e409cdc-d0c9-4fc0-b285-9371034b8002@1.call-me-seyed.ir:8080?path=/&security=none&encryption=none&type=ws#TEL;Father_vpn
 vless://2402a18b-77f3-4346-db46-4284cb037bb3@snapp.ir:2087?path=/BetForward&security=tls&encryption=none&host=cdn.xelira.ir&fp=chrome&type=ws&sni=cdn.xelira.ir#@VpnCostumer+|+بیا+تو+وصل+باش+💙

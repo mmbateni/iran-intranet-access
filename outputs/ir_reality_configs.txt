@@ -1,7 +1,9 @@
-# IR-exit + VLESS Reality (best DPI resistance) — 2026-12-29 21:13 UTC
-# 5 configs
+# IR-exit + VLESS Reality (best DPI resistance) — 2026-12-30 11:21 UTC
+# 7 configs
 vless://6767f87f-47d7-44de-bffd-ca7e44fb6cc8@185.112.59.226:443?security=reality&encryption=none&pbk=BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com&sid=d823f610fcf74b22#Tel@MARAMBASHI
 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=chrome&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#@V2ray_confiig
-vless://5875bfda-b470-4691-804a-e408372c9147@5.180.32.230:443?mode=gun&security=reality&encryption=none&pbk=cU1k0QQ-L_gatTpBx75Oe25RmYrxEZfA7Ce6yJd6d2c&fp=chrome&type=grpc&serviceName=anycast&sni=t-edge.deep-link.cloud&sid=9f24b7c183a6de50#@monix_shop8
 vless://a8dffcbf-d83e-4711-8694-3a865c39704f@109.122.201.190:8448?mode=stream-one&path=/static/app/v3&security=reality&encryption=none&extra={
+vless://5875bfda-b470-4691-804a-e408372c9147@5.180.32.230:443?mode=gun&security=reality&encryption=none&pbk=cU1k0QQ-L_gatTpBx75Oe25RmYrxEZfA7Ce6yJd6d2c&fp=chrome&type=grpc&serviceName=anycast&sni=t-edge.deep-link.cloud&sid=9f24b7c183a6de50#@monix_shop8
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#@NexGozar
 vless://27adf238-8358-482a-b72f-b3139d497cf3@cpu.mehranpccomp.com:2086?mode=stream-one&path=/explore&security=reality&encryption=none&extra={
+vless://f0f14b89-87df-e739-9b95-74f6f8d93e74@onix.pingfoor12ms.qzz.io:9007?security=reality&encryption=none&pbk=ZJe6qPBa2m9URVCR4Ji-U25k5kT2UHWdFza0LV3d-jI&headerType=none&fp=chrome&spx=/eli9vk7a7cud&type=tcp&sni=mirror.rasanegar.com&sid=4b97c605#@FarazV2ray

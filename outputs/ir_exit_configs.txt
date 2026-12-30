@@ -1,20 +1,23 @@
-# IR-exit (confirmed Iranian IP) — 2026-12-29 21:13 UTC
-# 18 configs
+# IR-exit (confirmed Iranian IP) — 2026-12-30 11:21 UTC
+# 21 configs
 vless://6767f87f-47d7-44de-bffd-ca7e44fb6cc8@185.112.59.226:443?security=reality&encryption=none&pbk=BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com&sid=d823f610fcf74b22#Tel@MARAMBASHI
 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=chrome&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#@V2ray_confiig
-vless://5875bfda-b470-4691-804a-e408372c9147@5.180.32.230:443?mode=gun&security=reality&encryption=none&pbk=cU1k0QQ-L_gatTpBx75Oe25RmYrxEZfA7Ce6yJd6d2c&fp=chrome&type=grpc&serviceName=anycast&sni=t-edge.deep-link.cloud&sid=9f24b7c183a6de50#@monix_shop8
 vless://a8dffcbf-d83e-4711-8694-3a865c39704f@109.122.201.190:8448?mode=stream-one&path=/static/app/v3&security=reality&encryption=none&extra={
+vless://5875bfda-b470-4691-804a-e408372c9147@5.180.32.230:443?mode=gun&security=reality&encryption=none&pbk=cU1k0QQ-L_gatTpBx75Oe25RmYrxEZfA7Ce6yJd6d2c&fp=chrome&type=grpc&serviceName=anycast&sni=t-edge.deep-link.cloud&sid=9f24b7c183a6de50#@monix_shop8
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#@NexGozar
 vless://27adf238-8358-482a-b72f-b3139d497cf3@cpu.mehranpccomp.com:2086?mode=stream-one&path=/explore&security=reality&encryption=none&extra={
+vless://f0f14b89-87df-e739-9b95-74f6f8d93e74@onix.pingfoor12ms.qzz.io:9007?security=reality&encryption=none&pbk=ZJe6qPBa2m9URVCR4Ji-U25k5kT2UHWdFza0LV3d-jI&headerType=none&fp=chrome&spx=/eli9vk7a7cud&type=tcp&sni=mirror.rasanegar.com&sid=4b97c605#@FarazV2ray
 vless://a7f4c93a-98e1-4835-82f0-0571f8378d14@185.143.233.5:443?path=%2Fchat%3Fed%3D128&security=tls&alpn=h2,http%2F1.1&encryption=none&insecure=1&host=hn.8lack.ir&fp=firefox&type=ws&allowInsecure=1&sni=hn.8lack.ir#@Vip_Security
 vless://bcbb541b-6e85-4115-a26a-8cf67eca09cf@185.143.233.233:443?path=%2Fvoip&security=tls&encryption=none&insecure=1&host=pishparda.ir&fp=chrome&type=ws&allowInsecure=1&sni=pishparda.ir#@Vip_Security
 vless://5e7ecc47-e424-4653-876e-c7515a2c82b4@94.183.209.43:443?path=/&security=none&encryption=none&type=ws#@hopev2ray💯
-vless://5a5c1c0e-8a78-41d5-932e-dafe58f25932@5.160.252.215:1500?mode=auto&path=/7890&security=none&encryption=none&extra={
+vless://a46f323c-2cb1-4bc4-822f-04c054b77de5@5.160.252.215:1500?mode=auto&path=/7890&security=none&encryption=none&extra={
 vless://2e409cdc-d0c9-4fc0-b285-9371034b8002@1.call-me-seyed.ir:8080?path=/&security=none&encryption=none&type=ws#TEL;Father_vpn
 vless://2402a18b-77f3-4346-db46-4284cb037bb3@snapp.ir:2087?path=/BetForward&security=tls&encryption=none&host=cdn.xelira.ir&fp=chrome&type=ws&sni=cdn.xelira.ir#@VpnCostumer+|+بیا+تو+وصل+باش+💙
 vmess://eyJhZGQiOiIxODUuMTQzLjIzNC4xMjAiLCJhaWQiOiIwIiwiaG9zdCI6Imtvb2NoZWhwYXMuY29tIiwiaWQiOiJiODMxMzgxZC02MzI0LTRkNTMtYWQ0Zi04Y2RhNDhiMzA4MTEiLCJuZXQiOiJ3cyIsInBhdGgiOiIvZ3JhcGhxbCIsInBvcnQiOiI4MCIsInBzIjoi2qnYp9mG2YHbjNmG2q8g2YfYp9uMINio24zYtNiq2LEgOiBWMnJheU5HaUAiLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiIiwidiI6IjIifQ==
+vmess://eyJhZGQiOiJpci5zYW5pY2gubG9jLmNjIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjM4YzVmN2ExLWM4YmYtNDIzZi1iODE3LWVmYjliNGY2NTE4MCIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvZ29vZ2xlLmNvbSIsInBvcnQiOiIyNTgzMyIsInBzIjoiVGVsLUBQcm94eU10QWxwaGHwn6ubMyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiaHR0cCIsInYiOiIyIn0=
 ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#🇫🇮
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpIOHJha1VBV2VONnpvOVpyTHNmUWZKNlFTX0U2SW15Ng3D3A==@213.176.16.147:1080#NL%F0%9F%87%B3%F0%9F%87%B1+%7C+213.176.16.147-1080+%7C+122.09ms
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwTEdDUG5qMldnenhYMUllZFc4eWQ3dHJ3UmxYcWpMYQ@109.122.251.86:20700#🇮🇷@tanhant
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJY1VFYTFlV1p4c0FLTzFWcWNVT3BlM1lYVS1ueWhkVw==@shadow2.ultimatemann.ir:9595#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+shadow2.ultimatemann.ir-9595+%7C+349.76ms
-ss://YWVzLTI1Ni1nY206ZmZhN2IyZWYtZmZmZS00NjQzLWI2N2MtZjlmYjlmYTY1NzY2@e1n1g.pubgpubg.org:443#🇸🇪@IRAN_V2PING
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206TEQ5eEEwSTVOckUvYVBLdm1YTjBrUT09@81.12.33.27:8443#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+81.12.33.27-8443+%7C+198.87ms
+ss://YWVzLTI1Ni1nY206ZmZhN2IyZWYtZmZmZS00NjQzLWI2N2MtZjlmYjlmYTY1NzY2@e1n1g.pubgpubg.org:443#🇸🇪@IRAN_V2PING
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJY1VFYTFlV1p4c0FLTzFWcWNVT3BlM1lYVS1ueWhkVw==@shadow2.ultimatemann.ir:9595#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+shadow2.ultimatemann.ir-9595+%7C+349.76ms
