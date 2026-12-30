@@ -1,3 +1,5 @@
-# IR mobile (MCI/Irancell/Rightel) — 2026-12-30 11:21 UTC
-# 1 configs
-vless://6767f87f-47d7-44de-bffd-ca7e44fb6cc8@185.112.59.226:443?security=reality&encryption=none&pbk=BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com&sid=d823f610fcf74b22#Tel@MARAMBASHI
+# IR mobile (MCI/Irancell/Rightel) — 2026-12-30 23:20 UTC
+# 3 configs
+vless://6767f87f-47d7-44de-bffd-ca7e44fb6cc8@185.112.59.226:443?security=reality&encryption=none&pbk=BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com&sid=d823f610fcf74b22#@VPsave
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@net.soft98ver2.com:301#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+net.soft98ver2.com-301+%7C+287.04ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw==@ger2.soft98ver2.com:305#IR%F0%9F%87%AE%F0%9F%87%B7+%7C+ger2.soft98ver2.com-305+%7C+255.69ms

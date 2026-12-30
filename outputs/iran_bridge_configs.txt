@@ -1,3 +1,5 @@
-# Armenia→Iran bridge-verified — 2026-12-30 11:21 UTC
-# 1 configs
-vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?allowInsecure=0&sni=es1.efv.me&fp=chrome&security=tls#%F0%9F%87%AA%F0%9F%87%B8ES_1%7C1.5MB/s
+# Armenia→Iran bridge-verified — 2026-12-30 23:20 UTC
+# 3 configs
+vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#@MDvpnSEC
+vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443?&security=reality&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&fp=chrome&sni=cdn.study.golangwikito.cfd&type=xhttp#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD%20%7C%20DEU
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?allowInsecure=0&sni=es1.efv.me&fp=chrome&security=tls#%F0%9F%87%AA%F0%9F%87%B8%20%E8%A5%BF%E7%8F%AD%E7%89%99%20%7C%20ESP%20%231
