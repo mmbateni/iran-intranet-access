@@ -1,7 +1,14 @@
-# IR-exit + VLESS Reality (best DPI resistance) — 2027-01-01 11:55 UTC
-# 5 configs
-vless://6767f87f-47d7-44de-bffd-ca7e44fb6cc8@185.112.59.226:443?security=reality&encryption=none&pbk=BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com&sid=d823f610fcf74b22#@fastkanfig
+# IR-exit + VLESS Reality (best DPI resistance) — 2027-01-01 21:00 UTC
+# 12 configs
 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=chrome&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#@V2ray_confiig
-vless://955d8dc7-5e3b-40ac-b2bb-bd8aa20fc7e6@213.176.77.113:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=gsdfb.wey-land.net&fp=chrome&pbk=_23n0BMThQL6WLCSf1kWtVlG5-hbIbOFeL_jWPC4ZVs#REALITY|DE🇩🇪
+vless://c19792e9-66de-4b5b-90ba-4fc939e70e5d@81.12.34.37:4064?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.nvidia.com&fp=chrome&pbk=cpl6BMRNLpFY6SsdOMPGasfzSYQpxx2gS-4R5zqmIjM&sid=628c94eb&type=tcp&headerType=none#Channel
+vless://f03cc56f-6a13-4b03-adb6-7aab2bc6a3c1@185.26.33.97:46352?encryption=none&security=reality&sni=aparat.com&fp=chrome&pbk=__lcFcVC57kfLlfES0Lq8I43safZelFeXw2sVOrVfE4&sid=1c016f4d18046d01&spx=/3979c8e5995d5d7&type=tcp&headerType=none#Channel
+vless://ef0214cd-47e7-432c-ac82-3051648e1170@80.244.7.53:2053?encryption=none&security=reality&type=xhttp&headerType=none&path=/he&mode=auto&extra={#@VPsave
 vless://a8dffcbf-d83e-4711-8694-3a865c39704f@109.122.201.190:8448?mode=stream-one&path=/static/app/v3&security=reality&encryption=none&extra={
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2,http%2F1.1&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#KZ🇰🇿
+vless://08987aa6-86c6-402f-9046-5edc810c88b4@panel.eblisnet.ir:8080?encryption=none&fp=chrome&pbk=JJTJG50ajs-wiUPKsU-iSpmyq3hZ_p1v3pKSY53FHQ0&security=reality&sid=c420&sni=www.google.com&spx=/9b8200e8ec7349f&support-x25519mlkem768=true&type=tcp#@V2ray_confiig
+vless://b4d8a5d0-34eb-4bd9-b2f7-4f1752ccda99@panel.programming-gaming.com:44761?type=tcp&encryption=none&security=reality&pbk=jPl1vHqOmMF0nreyfJUb6zJq_x1rU9RgdzbmhNwsRnQ&fp=chrome&sni=www.tesla.com&sid=2c&spx=/#@VPsave
+vless://85443204-3ffb-4b46-8bee-c1c1125c5941@nl1.shemrongold.com:443?encryption=none&type=tcp&security=reality&headerType=none&sni=www.microsoft.com&fp=chrome&insecure=1&allowInsecure=1&pbk=hmlIR-wKRjKr4fkO1DVyZqkAdARn3AWnl-CUxcOYGDo&sid=f0c4279ba5770be1&spx=/&flow=xtls-rprx-vision#@meliproxyy
+vless://1131f6fc-d8fe-41f7-afa5-dd50e46b7f66@deathinfamily.dtgitar.com:62318?mode=auto&path=/&security=reality&encryption=none&pbk=59Fl4mMEYwB2pOcBZzX4Bdd0OA4xG8BXjd73RtER_QQ&fp=chrome&type=xhttp&sni=radar.arvancloud.ir&sid=16fbfc284dcf4954#🇩🇪
+vless://7e3b3023-50f1-41ec-9830-379e19e09ee5@panel.programming-gaming.com:43586?security=reality&encryption=none&pbk=SuSn1uN5qEBgSDLtUIz7YqHPB3peoVJWlW9tVKV3BnA&headerType=&fp=chrome&spx=/&type=tcp&sni=www.tesla.com&sid=b0f5e3d1e4f674eb#14187@proxy_online_net
+vless://a5587d54-9845-4d79-a226-7a3821d7a9fb@ttun.starstoresite.ir:28404?security=reality&encryption=none&pbk=THtobFSlk_otI043-sjpFAEgtTlmW6G5sxI2M6wIvH4&headerType=none&fp=chrome&type=tcp&sni=amp-api-edge.apps.apple.com&sid=9f3ec6976aaf09d1#@proxy_online_net
+vless://a8631adb-9807-4f40-9ee1-7cedb6ee9749@tv.samesung.tr:47363?security=reality&encryption=none&pbk=6ePW9v314ZSQEB_NiMQIUYye1u7A9UIV3vjeDt8exBM&host=google.com&headerType=http&fp=chrome&type=tcp&sni=aparat.com&sid=40836d8b077e4865#🇮🇷256107

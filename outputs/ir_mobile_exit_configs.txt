@@ -1,3 +1,2 @@
-# IR mobile (MCI/Irancell/Rightel) — 2027-01-01 11:55 UTC
-# 1 configs
-vless://6767f87f-47d7-44de-bffd-ca7e44fb6cc8@185.112.59.226:443?security=reality&encryption=none&pbk=BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com&sid=d823f610fcf74b22#@fastkanfig
+# IR mobile (MCI/Irancell/Rightel) — 2027-01-01 21:00 UTC
+# 0 configs
